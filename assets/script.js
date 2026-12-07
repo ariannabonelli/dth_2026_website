@@ -61,8 +61,21 @@ const moveCarousel = (e, direction) => {
     case 3:
       if (direction == "prev") {
         artInFocus = parseInt(artInFocus) - 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
+        artInFocus = artInFocus.toString();
+        featureArt(artInFocus);
+        btnRight.classList.remove("btnDisabled");
+        btnRight.removeAttribute("disabled");
+          } else {
+        artInFocus = parseInt(artInFocus) + 1;
+        artInFocus = artInFocus.toString();
+        featureArt(artInFocus);
+        btnRight.classList.add("btnDisabled");
+        btnRight.setAttribute("disabled", "true");
+      }    
+      break;
+        case 4:
+      if (direction == "prev") {
+        artInFocus = parseInt(artInFocus) - 1;
         artInFocus = artInFocus.toString();
         featureArt(artInFocus);
         btnRight.classList.remove("btnDisabled");
