@@ -68,5 +68,16 @@
         <p class="blueText">Digital Technologies in the Humanities, fall 2026</p>
       </div>
     </footer>
+    <script>
+ const pageName = new URLSearchParams(window.location.search).get("page") || "page_one";
+const banners = {
+  page_one: "christmas1.jpg",
+  page_two: "christmas2.jpg",
+  page_three: "christmas3.jpg",
+  page_four: "christmas4.jpg"
+};
+document.getElementById("pageHero").style.backgroundImage =
+  'url("./assets/images/' + banners[pageName] + '")';
+</script>
   </body>
 </html>

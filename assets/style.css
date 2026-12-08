@@ -266,3 +266,17 @@ main em {
 .navLink:hover {
   color: #7b2d26;
 }
+
+#pageHero {
+  background-size: cover;
+  background-position: center;
+}
+
+#bannerShadow {
+  background-color: transparent;
+}
+
+#bannerShadow h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
