@@ -8,7 +8,7 @@ Who was involved?
 
 *People:*
 
--	The scammers, who were probably operating from abroad, since Danske Bank’s head of fraud prevention, Niels Halse, said the script did not fit Denmark. 
+-	The scammers: who were probably operating from abroad, since Danske Bank’s head of fraud prevention, Niels Halse, said the script did not fit Denmark. 
 -	The impersonated people: Carsten Egeriis, Danske Bank’s chief executive, former chief executive Jacob Aarup-Andersen and the CEO of A.P. Møller – Maersk and Nykredit. 
 -	The people reporting the scam: Niels Halse and the bank’s chief security officer Lance McGrath,  the journalists from Økonomisk Ugebrev, Børsen and FinansWatch who reported the cases, and the fact-checkers at TjekDet. 
 -	The targets: Danish social-media users and, in the second case, the bank’s own employees
