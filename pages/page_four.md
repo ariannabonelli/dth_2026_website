@@ -33,4 +33,8 @@ Who was involved?
 -	AI-manipulated audio;
 -	Social media platforms as the distribution channel;
 
-The scammers used AI tools to steal the faces and voices of real executives and distributed the result through social media to reach Danish users. The bank reacted through their legal and technical departments, while journalists and fact-checkers documented the fraud. The connection starts with the Bank itself. Banks like Danske also build AI into their own systems, and this connects the scam to a wider group of people working with these technologies every day. The connection becomes clear in the same month, when criminals used AI-manipulated videos and audio to pose as members of Danske Bank’s senior management in an attempt to get money out of the bank itself. This shows that a bank like Danske Bank is exposed on two fronts: its executives’ faces and voices can be stolen to trick customers, and its own leadership can be impersonated to attack the organisation directly.
+The scammers used AI tools to steal the faces and voices of real executives and distributed the result through social media to reach Danish users. The bank reacted through their legal and technical departments, while journalists and fact-checkers documented the fraud. 
+
+The connection starts with the Bank itself. Banks like Danske also build AI into their own systems, and this connects the scam to a wider group of people working with these technologies every day. The connection becomes clear in the same month, when criminals used AI-manipulated videos and audio to pose as members of Danske Bank’s senior management in an attempt to get money out of the bank itself. 
+
+This shows that a bank like Danske Bank is exposed on two fronts: its executives’ faces and voices can be stolen to trick customers, and its own leadership can be impersonated to attack the organisation directly.
