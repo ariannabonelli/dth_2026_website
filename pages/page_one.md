@@ -16,8 +16,8 @@ The greatest strengths are:
 
 OSS also encourages knowledge sharing. Contributors learn from each other and gain experience in new fields through community-based work. 
 
-[Open Source Software Explained: Benefits, Challenges, and How It Works](https://youtu.be/rSmkCdmL3KE)
-
 ## References
 
 https://www.freecodecamp.org/news/what-is-open-source-software-explained-in-plain-english/
+
+[Open Source Software Explained: Benefits, Challenges, and How It Works](https://youtu.be/rSmkCdmL3KE)
