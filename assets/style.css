@@ -262,3 +262,7 @@ main em {
   cursor: default;
   transform: none;
 }
+
+.navLink:hover {
+  color: #7b2d26;
+}
