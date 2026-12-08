@@ -242,3 +242,23 @@ main h3 {
 main em {
   color: #7b2d26;
 }
+
+.carouselBtn {
+  background: none;
+  border: none;
+  box-shadow: none;
+  font-size: 2.2rem;
+  color: #7b2d26;
+  cursor: pointer;
+}
+
+.carouselBtn:hover {
+  background: none;
+  transform: scale(1.2);
+}
+
+.carouselBtn.btnDisabled {
+  opacity: 0.3;
+  cursor: default;
+  transform: none;
+}
