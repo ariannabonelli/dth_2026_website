@@ -239,3 +239,7 @@ main h3 {
   align-self: center;
   margin: 0;
 }
+
+main em {
+  color: #7b2d26;
+}

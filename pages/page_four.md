@@ -10,6 +10,8 @@ The three companies handed the case over to their legal and technical department
 
 So far, no losses have been linked to these specific ads, but Danish social-media users were the target.
 
+
+
 Who was involved?
 
 *People:*
