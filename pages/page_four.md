@@ -40,3 +40,21 @@ The scammers used AI tools to steal the faces and voices of real executives and 
 The connection starts with the Bank itself. Banks like Danske also build AI into their own systems, and this connects the scam to a wider group of people working with these technologies every day. The connection becomes clear in the same month, when criminals used AI-manipulated videos and audio to pose as members of Danske Bank’s senior management in an attempt to get money out of the bank itself. 
 
 This shows that a bank like Danske Bank is exposed on two fronts: its executives’ faces and voices can be stolen to trick customers, and its own leadership can be impersonated to attack the organisation directly.
+
+
+**What does AI change?**
+
+Due to AI, scamming has become even easier. Before, you could scam someone with a phone call, and people learned to be alert to that: we know scammers call, so we are careful with unknown numbers. But AI is a “new” thing, and its use on social media has grown a lot in only a few years, making it harder to understand what is real and what is not. 
+This changes what the scammer can do. Before, faking a video of a well-known CEO meant you somehow needed the real footage; now AI can make the executives’ mouth movements match whatever the script says. 
+We also need to take into account reach. In the past one phone call reached just one person at a time; now one fake video reaches thousands at once, so many people see the same fake, and if some believe it, it looks even more convincing to the next ones.
+
+**How can we stop it, and what else would change?**
+
+The scam could be stopped by making social media platforms responsible for detecting and removing deepfake ads faster. In the Dansk Bank case, the banks could only hand the matter to their legal and technical departments and ask the platform to take the videos down, which is a slow process, while the video keeps circulating.
+A rule that forces platforms to act quickly against content showing real, identifiable people would have stopped the scam at the source.
+If we do this, then also we create a new problem: someone has to decide what counts as “fake”, and that decision would be made by private companies, not courts. Platforms could start removing too much, taking down real content or satirical videos by mistake, because it might be easier for them to delete first and ask questions later. So the same sure that protect us from deepfakes also give a few private platforms more power over what we are allowed to see.
+
+## References
+
+https://www.bankingnewsai.com/ai-incidents/danske-bank-2025-ceo-deepfake-investment-ads
+https://www.bankingnewsai.com/ai-incidents 
