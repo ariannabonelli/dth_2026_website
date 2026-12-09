@@ -24,7 +24,7 @@ The three companies handed the case over to their legal and technical department
 *Organisations:*
 
 -	Danske Bank, Maersk and Nykredit as the misused institutions; 
--	TV 2;
+-	TV 2 whose branding was copied in the fake interviews;
 -	The social media platforms (Instagram and Facebook);
 -	News media and fact-checkers who exposed the scam;
 
