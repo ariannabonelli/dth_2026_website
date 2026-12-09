@@ -8,11 +8,7 @@ In reality, the videos were deepfakes: artificial intelligence has been used to 
 
 The three companies handed the case over to their legal and technical departments to get the platforms to remove the videos. But that was not the end of it: in June 2025, the fact-checker TjekDet found an AI-generated video of former Danske Bank CEO Jacob Aarup-Andersen promoting investments in front of a Danske-style office background, and in May 2026, FinansWatch reported a new wave of AI-generated images of Carsten Egeriis circulating online. 
 
-So far, no losses have been linked to these specific ads, but Danish social-media users were the target.
-
-
-
-Who was involved?
+**Who was involved?**
 
 *People:*
 
@@ -44,14 +40,16 @@ This shows that a bank like Danske Bank is exposed on two fronts: its executives
 
 **What does AI change?**
 
-Due to AI, scamming has become even easier. Before, you could scam someone with a phone call, and people learned to be alert to that: we know scammers call, so we are careful with unknown numbers. But AI is a “new” thing, and its use on social media has grown a lot in only a few years, making it harder to understand what is real and what is not. 
+Due to AI, scamming has become easier. Before, you could scam someone with a phone call, and people learned to be alert to that: we know scammers call, so we are careful with unknown numbers. But AI is a “new” thing, and its use on social media has grown a lot in only a few years, making it harder to understand what is real and what is not. 
+
 This changes what the scammer can do. Before, faking a video of a well-known CEO meant you somehow needed the real footage; now AI can make the executives’ mouth movements match whatever the script says. 
+
 We also need to take into account reach. In the past one phone call reached just one person at a time; now one fake video reaches thousands at once, so many people see the same fake, and if some believe it, it looks even more convincing to the next ones.
 
 **How can we stop it, and what else would change?**
 
 The scam could be stopped by making social media platforms responsible for detecting and removing deepfake ads faster. In the Dansk Bank case, the banks could only hand the matter to their legal and technical departments and ask the platform to take the videos down, which is a slow process, while the video keeps circulating.
-A rule that forces platforms to act quickly against content showing real, identifiable people would have stopped the scam at the source.
+
 If we do this, then also we create a new problem: someone has to decide what counts as “fake”, and that decision would be made by private companies, not courts. Platforms could start removing too much, taking down real content or satirical videos by mistake, because it might be easier for them to delete first and ask questions later. So the same sure that protect us from deepfakes also give a few private platforms more power over what we are allowed to see.
 
 ## References
